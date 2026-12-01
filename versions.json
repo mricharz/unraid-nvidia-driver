@@ -1,8 +1,8 @@
 {
   "branches": {
     "production": {
-      "current": "620.73.04",
-      "last_prb": "620.70.06"
+      "current": "620.85.02",
+      "last_prb": "620.73.04"
     },
     "newfeature": {
       "current": "615.78.08",

@@ -7,7 +7,7 @@
   ],
   "branches": {
     "production": {
-      "driver_version": "620.73.04",
+      "driver_version": "620.85.02",
       "module_types": [
         "proprietary",
         "opensource"
@@ -150,6 +150,13 @@
     },
     {
       "driver_version": "620.70.06",
+      "module_types": [
+        "proprietary",
+        "opensource"
+      ]
+    },
+    {
+      "driver_version": "620.73.04",
       "module_types": [
         "proprietary",
         "opensource"
